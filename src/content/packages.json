@@ -1,0 +1,10 @@
+[
+  { "name": "Basic", "price": "$149", "note": "Placeholder price", "featured": false,
+    "features": ["Dyed film", "Choose 2 windows or rear only", "Fade-resistant", "Limited warranty"] },
+  { "name": "Carbon", "price": "$249", "note": "Placeholder price", "featured": true,
+    "features": ["Carbon film", "Full vehicle (sedan)", "Heat rejection", "Matte finish", "Lifetime warranty"] },
+  { "name": "Ceramic", "price": "$399", "note": "Placeholder price", "featured": false,
+    "features": ["Premium ceramic film", "Full vehicle", "Maximum heat and UV rejection", "Signal-friendly", "Lifetime warranty"] },
+  { "name": "Auto Care Add-On", "price": "$89", "note": "Placeholder price", "featured": false,
+    "features": ["Interior detail", "Exterior wash and wax", "Glass cleaning"] }
+]

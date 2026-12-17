@@ -1,0 +1,26 @@
+{
+  "name": "Shadow Tint and Auto Care",
+  "tagline": "Stay cool. Stay private. Stay protected.",
+  "heroSubtitle": "Professional window tinting and auto care you can trust.",
+  "phone": "(555) 555-5555",
+  "address": "123 Main St, Your City, ST 00000",
+  "hours": "Mon-Sat 9am-5pm",
+  "about": [
+    "Shadow Tint and Auto Care is a locally owned shop focused on quality film, clean installs and honest pricing.",
+    "Replace this text with your story: how long you have been in business, your warranty and what sets you apart."
+  ],
+  "social": [
+    { "label": "Facebook", "icon": "facebook", "url": "https://facebook.com/your-page" },
+    { "label": "Instagram", "icon": "instagram", "url": "https://instagram.com/your-page" },
+    { "label": "TikTok", "icon": "tiktok", "url": "https://tiktok.com/@your-page" },
+    { "label": "YouTube", "icon": "youtube", "url": "https://youtube.com/@your-page" }
+  ],
+  "gallery": [
+    { "title": "Sedan - Full Tint", "src": "" },
+    { "title": "SUV - Ceramic Tint", "src": "" },
+    { "title": "Truck - Windshield Strip", "src": "" },
+    { "title": "Coupe - Front Two", "src": "" },
+    { "title": "Auto Care Detail", "src": "" },
+    { "title": "Before and After", "src": "" }
+  ]
+}
